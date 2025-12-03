@@ -1,112 +1,76 @@
-
 # **Environment Configuration Guide**
 
 ## 📖 **Overview**
 
 This section provides a clear guide for configuring the environment variables required to run the application via **`docker-compose.yaml`**.
-The project integrates multiple external services—including **Ollama**, **Loki**, **Prometheus**, and **ChromaDB**—as well as internal application settings such as **Flask**.
-
-Before running the application, you must create a `.env` file in the project root and populate it with the required environment variables listed below.
+Before running the application, create a `.env` file in the project root and populate it with the required configuration variables listed below.
 
 ⚠️ **Important:** Replace all placeholder values (`<...>`) with your own.
-Never commit real secrets, keys, or credentials to the repository.
+Do **not** commit real secrets or credentials to the repository.
 
 ---
 
 ## 🚀 **Required Environment Variables**
 
-Populate your `.env` file with the following variables:
+Add the following environment variables to your `.env` file:
 
-| Category       | Variable          | Description                                                                  |
-| -------------- | ----------------- | ---------------------------------------------------------------------------- |
-| **Ollama**     | `OLLAMA_API_BASE` | URL of the Ollama server (e.g., `http://host.docker.internal:11434`).        |
-|                | `OLLAMA_MODEL`    | Model used by Ollama (e.g., `llama3.2:3b`).                                  |
-| **Loki**       | `LOKI_URL`        | Endpoint for Loki log aggregation (e.g., `http://loki:3100`).                |
-| **Prometheus** | `PROM_URL`        | Endpoint for Prometheus metrics monitoring (e.g., `http://prometheus:9090`). |
-| **Flask**      | `FLASK_ENV`       | Flask environment mode (e.g., `production`).                                 |
-| **ChromaDB**   | `CHROMA_API_KEY`  | **Sensitive:** API key for ChromaDB (`<your_chroma_api_key>`).               |
-|                | `CHROMA_TENANT`   | **Sensitive:** ChromaDB tenant ID (`<your_tenant_id>`).                      |
-|                | `CHROMA_DATABASE` | ChromaDB database name (e.g., `Dharmil`).                                    |
+| Category       | Variable          | Description                                    |
+| -------------- | ----------------- | ---------------------------------------------- |
+| **Ollama**     | `OLLAMA_API_BASE` | URL of the Ollama server.                      |
+|                | `OLLAMA_MODEL`    | Name of the model to be used by Ollama.        |
+| **Loki**       | `LOKI_URL`        | Endpoint for the Loki log aggregation system.  |
+| **Prometheus** | `PROM_URL`        | Endpoint for the Prometheus monitoring system. |
+| **Flask**      | `FLASK_ENV`       | Flask environment mode.                        |
+| **ChromaDB**   | `CHROMA_API_KEY`  | **Sensitive:** API key for ChromaDB.           |
+|                | `CHROMA_TENANT`   | **Sensitive:** Tenant identifier for ChromaDB. |
+|                | `CHROMA_DATABASE` | Database name for ChromaDB.                    |
 
 ---
 
 ## 🛠️ **Service Integration Details**
 
-### 🔹 **1. Ollama Setup (Log + AI Processing)**
+### 🔹 **1. Ollama Setup**
 
-The environment variables indicate that the project interacts with an external **Ollama** instance—possibly for generating insights or analyzing logs via AI models.
-
+The project communicates with an external **Ollama** instance for AI processing.
 To configure Ollama:
 
-1. Install **Ollama** on your host machine.
-2. Pull the model defined in `OLLAMA_MODEL`, for example:
-
-   ```bash
-   ollama pull llama3.2:3b
-   ```
-3. Start the Ollama server:
-
-   ```bash
-   ollama serve
-   ```
-4. Ensure it is accessible from Docker via:
-
-   ```
-   http://host.docker.internal:11434
-   ```
-
-This setup enables components (such as the AI-log service) to communicate with Ollama from inside Docker containers.
+1. Install Ollama on your host machine.
+2. Pull the required model listed in `OLLAMA_MODEL`.
+3. Start the Ollama server and ensure it is accessible from Docker containers.
 
 ---
 
 ### 🔹 **2. Loki & Prometheus Integration**
 
-* **Loki (`LOKI_URL`)** — central log aggregation system
-* **Prometheus (`PROM_URL`)** — monitoring and metrics collection
+* **Loki** handles log aggregation.
+* **Prometheus** handles metrics collection.
 
-These URLs allow Docker services (Promtail, Flask API, AI log processor, etc.) to push logs and metrics for analysis.
-
-The repository structure referencing `prometheus/` and `promtail/` suggests pre-existing configuration for these tools.
+Ensure `LOKI_URL` and `PROM_URL` point to the correct service endpoints within your Docker setup.
 
 ---
 
 ### 🔹 **3. ChromaDB Configuration**
 
-The `.env` file contains several ChromaDB-specific variables:
+You must provide:
 
-* `CHROMA_API_KEY`
-* `CHROMA_TENANT`
-* `CHROMA_DATABASE`
+* ChromaDB API key
+* Tenant ID
+* Database name
 
-These support secure connections to a remote or local ChromaDB instance—likely used for vector storage, semantic search, or log embedding retrieval.
-
----
-
-## ⚡ **Using Kafka for Real Log Streams**
-
-The repository includes a `fake_logs/` directory, indicating simulated logs.
-To move to **real production logs**, Kafka is recommended.
-
-### Transition Steps:
-
-1. **Replace fake log generation**
-
-   * Applications should push logs to a Kafka producer instead of writing to files.
-
-2. **Update Promtail or Flask ingestion**
-
-   * Components should consume logs from Kafka topics instead of reading file-based logs.
-
-3. **Feed logs into Loki**
-
-   * Promtail or a custom consumer forwards Kafka messages into `LOKI_URL` for centralized log storage.
-
-This approach enables genuine real-time log analysis through the existing AI + monitoring pipeline.
+These variables ensure secure and authenticated connections to your ChromaDB instance.
 
 ---
 
-## 📄 **Summary**
+## ⚡ **Optional: Kafka for Real Log Streams**
 
-This configuration guide ensures that all services—Ollama, Loki, Prometheus, ChromaDB, and Flask—are correctly connected through a unified `.env` file prior to launching the system via Docker.
+If you want to switch from simulated logs to real-time log ingestion using Kafka:
+
+1. Configure your applications to send logs to a Kafka producer.
+2. Modify your ingestion service (Promtail or custom API) to consume logs from Kafka topics.
+3. Forward consumed logs to Loki for aggregation.
+
+This enables real-time, production-grade log analysis.
+
+---
 
 
