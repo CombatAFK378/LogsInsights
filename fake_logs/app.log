@@ -8099,3 +8099,696 @@
 2025-11-09 14:32:51,397 [INFO] [db-connection] Executed query in 132ms: SELECT * FROM users WHERE id=156
 2025-11-09 14:32:53,337 [ERROR] [auth-service] Failed to validate credentials for user_id=2270, reason=InvalidSignatureError
 2025-11-09 14:32:54,403 [INFO] [db-connection] Executed query in 132ms: SELECT * FROM users WHERE id=1040
+2025-12-03 14:52:45,695 [INFO] [db-connection] Executed query in 107ms: SELECT * FROM users WHERE id=1601
+2025-12-03 14:52:47,359 [ERROR] [kafka-producer] Failed to send message to topic=user-activity, error=TimeoutException
+2025-12-03 14:52:48,115 [INFO] [db-connection] Executed query in 70ms: SELECT * FROM users WHERE id=1505
+2025-12-03 14:52:49,569 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=8eb2cae2-6908-4ffa-bdbd-76bfded1d108
+2025-12-03 14:52:50,663 [ERROR] [db-connection] Deadlock detected in transaction_id=5561a00ea9e1, rolling back
+2025-12-03 14:52:52,381 [ERROR] [auth-service] Failed to validate credentials for user_id=2177, reason=InvalidSignatureError
+2025-12-03 14:52:54,006 [INFO] [cache-manager] Cache hit for key=user:244
+2025-12-03 14:52:55,051 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=7fae6a13-956c-401d-b69f-899cf7436350
+2025-12-03 14:52:56,907 [ERROR] [auth-service] Failed to validate credentials for user_id=2962, reason=InvalidSignatureError
+2025-12-03 14:52:57,700 [INFO] [cache-manager] Cache hit for key=user:485
+2025-12-03 14:52:59,237 [WARNING] [api-gateway] Slow API response 1658ms for endpoint /api/v1/orders
+2025-12-03 14:53:00,408 [ERROR] [db-connection] Deadlock detected in transaction_id=ffdf5712db0a, rolling back
+2025-12-03 14:53:00,908 [ERROR] [api-gateway] Upstream service unavailable: /metrics (status=502)
+2025-12-03 14:53:01,250 [INFO] [auth-service] User login success user_id=3870 session_id=5831fb2d-bc2d-4f15-b3db-36afffc1079c
+2025-12-03 14:53:02,377 [INFO] [cache-manager] Cache hit for key=user:368
+2025-12-03 14:53:03,861 [INFO] [db-connection] Executed query in 14ms: SELECT * FROM users WHERE id=1829
+2025-12-03 14:53:04,190 [ERROR] [db-connection] DB connection timeout after 1373ms while acquiring from pool_size=40
+2025-12-03 14:53:05,016 [INFO] [db-connection] Executed query in 168ms: SELECT * FROM users WHERE id=215
+2025-12-03 14:53:05,843 [ERROR] [db-connection] DB connection timeout after 557ms while acquiring from pool_size=15
+2025-12-03 14:53:07,347 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 14:53:07,787 [ERROR] [auth-service] Failed to validate credentials for user_id=4640, reason=InvalidSignatureError
+2025-12-03 14:53:09,517 [ERROR] [db-connection] Deadlock detected in transaction_id=042915b74f52, rolling back
+2025-12-03 14:53:11,202 [ERROR] [cache-manager] Redis connection error: BrokenPipeError
+2025-12-03 14:53:12,444 [INFO] [kafka-producer] Produced message to topic=order-stream offset=8830
+2025-12-03 14:53:14,016 [ERROR] [db-connection] DB connection timeout after 800ms while acquiring from pool_size=45
+2025-12-03 14:53:14,442 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 14:53:14,932 [INFO] [auth-service] User login success user_id=3928 session_id=a6bf8385-e8ed-4b41-96a2-137702e9b79b
+2025-12-03 14:53:16,628 [INFO] [kafka-producer] Produced message to topic=order-stream offset=2988
+2025-12-03 14:53:17,959 [INFO] [kafka-producer] Produced message to topic=order-stream offset=6475
+2025-12-03 14:53:19,808 [INFO] [db-connection] Executed query in 141ms: SELECT * FROM users WHERE id=1284
+2025-12-03 14:53:21,656 [INFO] [api-gateway] Received GET request to /api/v1/login
+2025-12-03 14:53:22,876 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=a50b6f69-ccca-4ef0-be45-ec5694b23b44
+2025-12-03 14:53:23,223 [ERROR] [auth-service] Failed to validate credentials for user_id=2904, reason=InvalidSignatureError
+2025-12-03 14:53:24,469 [ERROR] [kafka-producer] Failed to send message to topic=order-stream, error=TimeoutException
+2025-12-03 14:53:25,254 [ERROR] [db-connection] Deadlock detected in transaction_id=ee4f40fc23bd, rolling back
+2025-12-03 14:53:25,718 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=32a07f8b-4d05-4b6c-bc81-90288ea32bb2
+2025-12-03 14:53:26,086 [ERROR] [db-connection] Deadlock detected in transaction_id=3b6bc100f955, rolling back
+2025-12-03 14:53:27,283 [INFO] [api-gateway] Received DELETE request to /api/v1/user
+2025-12-03 14:53:28,295 [ERROR] [kafka-producer] Failed to send message to topic=order-stream, error=TimeoutException
+2025-12-03 14:53:29,119 [WARNING] [db-connection] Connection pool exhausted, waiting threads=783
+2025-12-03 14:53:29,890 [INFO] [kafka-producer] Produced message to topic=order-stream offset=5014
+2025-12-03 14:53:30,930 [INFO] [kafka-producer] Produced message to topic=order-stream offset=8736
+2025-12-03 14:53:32,312 [INFO] [api-gateway] Received DELETE request to /api/v1/user
+2025-12-03 14:53:33,345 [WARNING] [auth-service] JWT token expired for user_id=4074
+2025-12-03 14:53:35,024 [ERROR] [db-connection] Deadlock detected in transaction_id=84439663ab89, rolling back
+2025-12-03 14:53:36,908 [WARNING] [auth-service] JWT token expired for user_id=2307
+2025-12-03 14:53:38,432 [ERROR] [api-gateway] Upstream service unavailable: /metrics (status=504)
+2025-12-03 14:53:39,200 [ERROR] [db-connection] Deadlock detected in transaction_id=cc2327a1dc0d, rolling back
+2025-12-03 14:53:39,849 [INFO] [api-gateway] Received GET request to /metrics
+2025-12-03 14:53:41,671 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=a7aecaaf-036b-4731-84f3-5d46fae49bf7
+2025-12-03 14:53:42,154 [ERROR] [auth-service] Failed to validate credentials for user_id=3705, reason=InvalidSignatureError
+2025-12-03 14:53:42,698 [WARNING] [db-connection] Connection pool exhausted, waiting threads=802
+2025-12-03 14:53:44,460 [WARNING] [api-gateway] Slow API response 2655ms for endpoint /api/v1/orders
+2025-12-03 14:53:46,003 [WARNING] [db-connection] Connection pool exhausted, waiting threads=354
+2025-12-03 14:53:47,216 [WARNING] [auth-service] JWT token expired for user_id=1919
+2025-12-03 14:53:49,111 [ERROR] [db-connection] DB connection timeout after 417ms while acquiring from pool_size=41
+2025-12-03 14:53:50,263 [WARNING] [api-gateway] Slow API response 988ms for endpoint /api/v1/orders
+2025-12-03 14:53:51,789 [INFO] [db-connection] Executed query in 76ms: SELECT * FROM users WHERE id=1142
+2025-12-03 14:53:52,506 [WARNING] [cache-manager] Cache miss for key=user:421, fetching from DB
+2025-12-03 14:53:54,160 [ERROR] [auth-service] Failed to validate credentials for user_id=2098, reason=InvalidSignatureError
+2025-12-03 14:53:54,704 [INFO] [kafka-producer] Produced message to topic=user-activity offset=6931
+2025-12-03 14:53:55,120 [INFO] [db-connection] Executed query in 149ms: SELECT * FROM users WHERE id=1674
+2025-12-03 14:53:56,893 [INFO] [api-gateway] Received PATCH request to /api/v1/login
+2025-12-03 14:53:57,673 [ERROR] [kafka-producer] Failed to send message to topic=user-activity, error=TimeoutException
+2025-12-03 14:53:58,060 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=1527d4f8-c2c7-4542-88cc-5c209f98ff56
+2025-12-03 14:53:59,105 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 14:54:00,837 [INFO] [cache-manager] Cache hit for key=user:187
+2025-12-03 14:54:02,561 [WARNING] [api-gateway] Slow API response 1449ms for endpoint /api/v1/user
+2025-12-03 14:54:04,325 [INFO] [db-connection] Executed query in 107ms: SELECT * FROM users WHERE id=634
+2025-12-03 14:54:05,258 [ERROR] [auth-service] Failed to validate credentials for user_id=2738, reason=InvalidSignatureError
+2025-12-03 14:54:06,859 [INFO] [db-connection] Executed query in 40ms: SELECT * FROM users WHERE id=1877
+2025-12-03 14:54:08,411 [WARNING] [cache-manager] Cache miss for key=user:28, fetching from DB
+2025-12-03 14:54:09,794 [ERROR] [api-gateway] Upstream service unavailable: /health (status=503)
+2025-12-03 14:54:10,907 [ERROR] [db-connection] DB connection timeout after 335ms while acquiring from pool_size=35
+2025-12-03 14:54:12,499 [INFO] [cache-manager] Cache hit for key=user:143
+2025-12-03 14:54:14,212 [ERROR] [kafka-producer] Failed to send message to topic=order-stream, error=TimeoutException
+2025-12-03 14:54:15,483 [WARNING] [auth-service] JWT token expired for user_id=4833
+2025-12-03 14:54:16,167 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=af69342c-6e1a-486b-9537-9665b299f1cb
+2025-12-03 14:54:17,345 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/login (status=503)
+2025-12-03 14:54:17,936 [WARNING] [db-connection] Connection pool exhausted, waiting threads=247
+2025-12-03 14:54:19,467 [INFO] [db-connection] Executed query in 184ms: SELECT * FROM users WHERE id=999
+2025-12-03 14:54:20,707 [WARNING] [cache-manager] Cache miss for key=user:255, fetching from DB
+2025-12-03 14:54:21,273 [WARNING] [auth-service] JWT token expired for user_id=4967
+2025-12-03 14:54:21,687 [INFO] [db-connection] Executed query in 129ms: SELECT * FROM users WHERE id=612
+2025-12-03 14:54:22,269 [INFO] [cache-manager] Cache hit for key=user:277
+2025-12-03 14:54:22,856 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=8918037c-62a0-4224-be1c-323b03a0e457
+2025-12-03 14:54:23,720 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 14:54:25,672 [WARNING] [auth-service] JWT token expired for user_id=3442
+2025-12-03 14:54:26,813 [INFO] [auth-service] User login success user_id=2877 session_id=56b5fa66-58b7-4def-955e-9837c3a99fd7
+2025-12-03 14:54:28,238 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 14:54:29,381 [ERROR] [db-connection] DB connection timeout after 1091ms while acquiring from pool_size=48
+2025-12-03 14:54:30,105 [INFO] [cache-manager] Cache hit for key=user:231
+2025-12-03 14:54:31,236 [WARNING] [db-connection] Connection pool exhausted, waiting threads=950
+2025-12-03 14:54:31,724 [INFO] [api-gateway] Received PATCH request to /api/v1/user
+2025-12-03 14:54:32,594 [WARNING] [db-connection] Connection pool exhausted, waiting threads=659
+2025-12-03 14:54:33,790 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=1c4f681f-1081-4787-ae1b-49ea5614e65d
+2025-12-03 14:54:34,675 [WARNING] [cache-manager] Cache miss for key=user:280, fetching from DB
+2025-12-03 14:54:35,920 [ERROR] [db-connection] DB connection timeout after 1721ms while acquiring from pool_size=40
+2025-12-03 14:54:37,042 [INFO] [api-gateway] Received POST request to /api/v1/orders
+2025-12-03 14:54:38,769 [INFO] [kafka-producer] Produced message to topic=auth-events offset=3810
+2025-12-03 14:54:40,096 [WARNING] [db-connection] Connection pool exhausted, waiting threads=817
+2025-12-03 14:54:40,520 [WARNING] [cache-manager] Cache miss for key=user:455, fetching from DB
+2025-12-03 14:54:42,296 [INFO] [db-connection] Executed query in 179ms: SELECT * FROM users WHERE id=1991
+2025-12-03 14:54:43,886 [INFO] [auth-service] User login success user_id=2211 session_id=fe98a084-4fac-467a-b8b5-c1b5aafedc7c
+2025-12-03 14:54:44,325 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=5cacf832-9eba-49b1-a149-087ac54e9001
+2025-12-03 14:54:45,557 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/orders (status=502)
+2025-12-03 14:54:46,951 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 14:54:47,361 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/login (status=504)
+2025-12-03 14:54:48,207 [INFO] [auth-service] User login success user_id=4160 session_id=2c1e63a6-dab2-42c0-b010-d72e157acd2e
+2025-12-03 14:54:49,560 [ERROR] [cache-manager] Redis connection error: BrokenPipeError
+2025-12-03 14:54:50,425 [INFO] [kafka-producer] Produced message to topic=order-stream offset=9605
+2025-12-03 14:54:51,912 [ERROR] [db-connection] DB connection timeout after 1758ms while acquiring from pool_size=17
+2025-12-03 14:54:53,071 [WARNING] [api-gateway] Slow API response 1105ms for endpoint /api/v1/user
+2025-12-03 14:54:54,514 [INFO] [kafka-producer] Produced message to topic=notifications offset=9889
+2025-12-03 14:54:55,736 [INFO] [cache-manager] Cache hit for key=user:233
+2025-12-03 14:54:56,336 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 14:54:56,941 [INFO] [auth-service] User login success user_id=2570 session_id=e0cad211-3890-4189-94f6-356e78374055
+2025-12-03 14:54:57,429 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 14:54:58,374 [INFO] [db-connection] Executed query in 143ms: SELECT * FROM users WHERE id=1085
+2025-12-03 14:54:58,729 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/user (status=503)
+2025-12-03 14:54:59,613 [INFO] [db-connection] Executed query in 128ms: SELECT * FROM users WHERE id=240
+2025-12-03 14:55:01,028 [INFO] [db-connection] Executed query in 125ms: SELECT * FROM users WHERE id=606
+2025-12-03 14:55:02,969 [INFO] [kafka-producer] Produced message to topic=user-activity offset=5660
+2025-12-03 14:55:03,749 [WARNING] [db-connection] Connection pool exhausted, waiting threads=549
+2025-12-03 14:55:04,892 [INFO] [kafka-producer] Produced message to topic=order-stream offset=3819
+2025-12-03 14:55:06,423 [ERROR] [auth-service] Failed to validate credentials for user_id=1358, reason=InvalidSignatureError
+2025-12-03 14:55:07,491 [INFO] [auth-service] User login success user_id=4957 session_id=71d24b3a-9384-4759-86b6-7f7102acf04b
+2025-12-03 14:55:08,178 [ERROR] [cache-manager] Redis connection error: ConnectionRefusedError
+2025-12-03 14:55:09,794 [ERROR] [api-gateway] Upstream service unavailable: /health (status=503)
+2025-12-03 14:55:11,579 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 14:55:12,746 [INFO] [db-connection] Executed query in 77ms: SELECT * FROM users WHERE id=372
+2025-12-03 14:55:14,546 [WARNING] [cache-manager] Cache miss for key=user:457, fetching from DB
+2025-12-03 14:55:15,777 [WARNING] [api-gateway] Slow API response 2630ms for endpoint /api/v1/user
+2025-12-03 14:55:16,610 [WARNING] [cache-manager] Cache miss for key=user:358, fetching from DB
+2025-12-03 14:55:17,154 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 14:55:17,917 [ERROR] [db-connection] Deadlock detected in transaction_id=ff7096bef6fe, rolling back
+2025-12-03 14:55:18,956 [INFO] [auth-service] User login success user_id=2274 session_id=0b38dc4f-b643-416f-8dc7-81f607dcee27
+2025-12-03 14:55:20,131 [INFO] [kafka-producer] Produced message to topic=notifications offset=5074
+2025-12-03 14:55:20,722 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 14:55:21,667 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=53f80f23-430d-4ab9-a4a9-9cb8dcbbe33a
+2025-12-03 14:55:22,657 [INFO] [api-gateway] Received DELETE request to /api/v1/user
+2025-12-03 14:55:24,149 [ERROR] [auth-service] Failed to validate credentials for user_id=4365, reason=InvalidSignatureError
+2025-12-03 14:55:25,778 [ERROR] [kafka-producer] Failed to send message to topic=user-activity, error=TimeoutException
+2025-12-03 14:55:27,017 [ERROR] [cache-manager] Redis connection error: ConnectionRefusedError
+2025-12-03 14:59:57,317 [INFO] [auth-service] User login success user_id=3793 session_id=861e0bf7-0d1f-4d46-b6c4-c561a2436255
+2025-12-03 14:59:58,454 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=e8414955-83d3-4120-8b96-9072a3ac2c9b
+2025-12-03 14:59:58,856 [ERROR] [db-connection] Deadlock detected in transaction_id=15ebe2a92422, rolling back
+2025-12-03 14:59:59,436 [WARNING] [db-connection] Connection pool exhausted, waiting threads=950
+2025-12-03 15:00:00,139 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=4add457d-e87e-41aa-8096-847043197a00
+2025-12-03 15:00:01,708 [ERROR] [db-connection] Deadlock detected in transaction_id=15727a93bbed, rolling back
+2025-12-03 15:00:02,824 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=3f4c1ce6-732a-4142-8d29-2e37deb90af3
+2025-12-03 15:00:03,599 [INFO] [cache-manager] Cache hit for key=user:144
+2025-12-03 15:00:04,691 [WARNING] [auth-service] JWT token expired for user_id=1102
+2025-12-03 15:00:06,129 [ERROR] [auth-service] Failed to validate credentials for user_id=3372, reason=InvalidSignatureError
+2025-12-03 15:00:06,764 [INFO] [cache-manager] Cache hit for key=user:272
+2025-12-03 15:00:07,310 [INFO] [kafka-producer] Produced message to topic=user-activity offset=2509
+2025-12-03 15:00:07,624 [WARNING] [auth-service] JWT token expired for user_id=3074
+2025-12-03 15:00:09,057 [ERROR] [db-connection] Deadlock detected in transaction_id=627b8a2f4774, rolling back
+2025-12-03 15:00:11,052 [ERROR] [auth-service] Failed to validate credentials for user_id=3967, reason=InvalidSignatureError
+2025-12-03 15:00:12,424 [INFO] [auth-service] User login success user_id=3780 session_id=bda02cd0-8ece-49e7-a23c-89d2fec5e105
+2025-12-03 15:00:13,158 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 15:00:13,929 [WARNING] [db-connection] Connection pool exhausted, waiting threads=948
+2025-12-03 15:00:14,975 [WARNING] [auth-service] JWT token expired for user_id=3435
+2025-12-03 15:00:16,303 [INFO] [kafka-producer] Produced message to topic=auth-events offset=3833
+2025-12-03 15:00:18,127 [ERROR] [db-connection] Deadlock detected in transaction_id=3cc9750a611d, rolling back
+2025-12-03 15:00:19,747 [INFO] [kafka-producer] Produced message to topic=auth-events offset=1106
+2025-12-03 15:00:21,203 [WARNING] [db-connection] Connection pool exhausted, waiting threads=342
+2025-12-03 15:00:22,816 [WARNING] [cache-manager] Cache miss for key=user:257, fetching from DB
+2025-12-03 15:00:23,673 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/orders (status=503)
+2025-12-03 15:00:25,527 [WARNING] [api-gateway] Slow API response 2240ms for endpoint /api/v1/user
+2025-12-03 15:00:26,328 [ERROR] [db-connection] DB connection timeout after 338ms while acquiring from pool_size=11
+2025-12-03 15:00:27,524 [ERROR] [auth-service] Failed to validate credentials for user_id=3092, reason=InvalidSignatureError
+2025-12-03 15:00:28,451 [ERROR] [db-connection] Deadlock detected in transaction_id=75cf6522bf51, rolling back
+2025-12-03 15:00:29,595 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=583b16b3-44d6-4386-9c3a-cc06e0a54dc9
+2025-12-03 15:00:30,988 [INFO] [cache-manager] Cache hit for key=user:181
+2025-12-03 15:00:32,084 [ERROR] [api-gateway] Upstream service unavailable: /health (status=502)
+2025-12-03 15:00:32,573 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=9b6616c3-9d81-4038-86b8-095d686e18b1
+2025-12-03 15:00:33,798 [ERROR] [db-connection] DB connection timeout after 1472ms while acquiring from pool_size=36
+2025-12-03 15:00:35,557 [ERROR] [auth-service] Failed to validate credentials for user_id=1554, reason=InvalidSignatureError
+2025-12-03 15:00:36,809 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 15:00:37,280 [INFO] [db-connection] Executed query in 104ms: SELECT * FROM users WHERE id=1232
+2025-12-03 15:00:38,473 [WARNING] [db-connection] Connection pool exhausted, waiting threads=330
+2025-12-03 15:00:38,921 [WARNING] [cache-manager] Cache miss for key=user:399, fetching from DB
+2025-12-03 15:00:40,642 [INFO] [auth-service] User login success user_id=2853 session_id=4868b029-2695-43d0-b7f8-49c713c070fe
+2025-12-03 15:00:42,025 [ERROR] [kafka-producer] Failed to send message to topic=order-stream, error=TimeoutException
+2025-12-03 15:00:43,508 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 15:00:45,020 [ERROR] [db-connection] DB connection timeout after 1403ms while acquiring from pool_size=49
+2025-12-03 15:00:46,456 [WARNING] [api-gateway] Slow API response 2008ms for endpoint /api/v1/user
+2025-12-03 15:00:47,042 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:00:48,884 [WARNING] [db-connection] Connection pool exhausted, waiting threads=463
+2025-12-03 15:01:18,802 [INFO] [api-gateway] Received POST request to /api/v1/login
+2025-12-03 15:01:20,704 [INFO] [db-connection] Executed query in 102ms: SELECT * FROM users WHERE id=1962
+2025-12-03 15:01:21,797 [WARNING] [api-gateway] Slow API response 1145ms for endpoint /api/v1/login
+2025-12-03 15:01:22,129 [WARNING] [cache-manager] Cache miss for key=user:427, fetching from DB
+2025-12-03 15:01:23,793 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 15:01:25,530 [WARNING] [cache-manager] Cache miss for key=user:6, fetching from DB
+2025-12-03 15:01:26,452 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:01:27,784 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:01:29,784 [WARNING] [auth-service] JWT token expired for user_id=4286
+2025-12-03 15:01:31,090 [ERROR] [auth-service] Failed to validate credentials for user_id=2825, reason=InvalidSignatureError
+2025-12-03 15:01:31,408 [INFO] [db-connection] Executed query in 33ms: SELECT * FROM users WHERE id=1199
+2025-12-03 15:01:31,851 [INFO] [cache-manager] Cache hit for key=user:442
+2025-12-03 15:01:33,558 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/user (status=503)
+2025-12-03 15:01:34,619 [WARNING] [api-gateway] Slow API response 1720ms for endpoint /api/v1/user
+2025-12-03 15:01:36,179 [INFO] [auth-service] User login success user_id=3497 session_id=c3a06bfc-e5b9-4aa8-963a-68b025594cbb
+2025-12-03 15:01:37,375 [INFO] [kafka-producer] Produced message to topic=auth-events offset=4939
+2025-12-03 15:01:39,270 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 15:01:40,066 [INFO] [cache-manager] Cache hit for key=user:403
+2025-12-03 15:01:41,082 [WARNING] [db-connection] Connection pool exhausted, waiting threads=442
+2025-12-03 15:01:41,595 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=ff410a93-163f-463c-8270-ef71929b1845
+2025-12-03 15:01:43,554 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=dec7f3ea-c528-4f81-a304-fa8d12eb1b13
+2025-12-03 15:01:43,996 [INFO] [auth-service] User login success user_id=4453 session_id=f51cf3fd-917d-4902-9cdd-8fd71f4a7ade
+2025-12-03 15:01:44,685 [ERROR] [db-connection] DB connection timeout after 939ms while acquiring from pool_size=21
+2025-12-03 15:01:46,585 [ERROR] [db-connection] Deadlock detected in transaction_id=cc99ac941e99, rolling back
+2025-12-03 15:01:48,403 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/orders (status=504)
+2025-12-03 15:01:49,320 [INFO] [auth-service] User login success user_id=3791 session_id=4a6ca237-518b-48ff-99fd-9b7f66d72eac
+2025-12-03 15:01:49,852 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 15:01:51,784 [WARNING] [auth-service] JWT token expired for user_id=4965
+2025-12-03 15:01:52,371 [WARNING] [db-connection] Connection pool exhausted, waiting threads=755
+2025-12-03 15:01:53,942 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:01:54,838 [INFO] [kafka-producer] Produced message to topic=notifications offset=4218
+2025-12-03 15:01:55,399 [ERROR] [kafka-producer] Failed to send message to topic=order-stream, error=TimeoutException
+2025-12-03 15:01:55,759 [WARNING] [db-connection] Connection pool exhausted, waiting threads=974
+2025-12-03 15:01:57,358 [ERROR] [auth-service] Failed to validate credentials for user_id=4625, reason=InvalidSignatureError
+2025-12-03 15:01:59,227 [ERROR] [api-gateway] Upstream service unavailable: /health (status=504)
+2025-12-03 15:02:00,083 [INFO] [db-connection] Executed query in 188ms: SELECT * FROM users WHERE id=1191
+2025-12-03 15:02:01,345 [WARNING] [db-connection] Connection pool exhausted, waiting threads=159
+2025-12-03 15:02:02,970 [WARNING] [cache-manager] Cache miss for key=user:123, fetching from DB
+2025-12-03 15:02:03,913 [ERROR] [db-connection] Deadlock detected in transaction_id=6651ec46751b, rolling back
+2025-12-03 15:02:05,318 [ERROR] [auth-service] Failed to validate credentials for user_id=1560, reason=InvalidSignatureError
+2025-12-03 15:02:05,666 [INFO] [cache-manager] Cache hit for key=user:468
+2025-12-03 15:02:06,146 [INFO] [auth-service] User login success user_id=1351 session_id=30acbc06-7455-46ba-ae45-8a1f2998526b
+2025-12-03 15:02:07,224 [WARNING] [api-gateway] Slow API response 2751ms for endpoint /api/v1/user
+2025-12-03 15:02:08,090 [ERROR] [db-connection] DB connection timeout after 774ms while acquiring from pool_size=24
+2025-12-03 15:02:08,735 [INFO] [auth-service] User login success user_id=1397 session_id=b4bdf9a9-9de6-4cb3-9d54-db92c716bbfd
+2025-12-03 15:02:09,070 [INFO] [api-gateway] Received GET request to /metrics
+2025-12-03 15:02:10,624 [WARNING] [db-connection] Connection pool exhausted, waiting threads=511
+2025-12-03 15:02:12,529 [ERROR] [db-connection] Deadlock detected in transaction_id=54302ac68311, rolling back
+2025-12-03 15:02:13,096 [INFO] [cache-manager] Cache hit for key=user:237
+2025-12-03 15:02:15,019 [INFO] [api-gateway] Received POST request to /api/v1/user
+2025-12-03 15:02:15,750 [WARNING] [db-connection] Connection pool exhausted, waiting threads=878
+2025-12-03 15:03:21,651 [WARNING] [auth-service] JWT token expired for user_id=2941
+2025-12-03 15:03:23,576 [WARNING] [cache-manager] Cache miss for key=user:267, fetching from DB
+2025-12-03 15:03:24,898 [WARNING] [db-connection] Connection pool exhausted, waiting threads=601
+2025-12-03 15:03:25,573 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=3e2bbf57-113a-4322-8123-c85bd1de8525
+2025-12-03 15:03:26,308 [WARNING] [db-connection] Connection pool exhausted, waiting threads=497
+2025-12-03 15:03:26,641 [INFO] [db-connection] Executed query in 166ms: SELECT * FROM users WHERE id=510
+2025-12-03 15:03:28,352 [INFO] [api-gateway] Received POST request to /metrics
+2025-12-03 15:03:28,918 [WARNING] [auth-service] JWT token expired for user_id=4676
+2025-12-03 15:03:30,268 [ERROR] [db-connection] Deadlock detected in transaction_id=be41f7c705f2, rolling back
+2025-12-03 15:03:32,266 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 15:03:33,474 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/orders (status=504)
+2025-12-03 15:03:34,585 [INFO] [auth-service] User login success user_id=4115 session_id=2e29c360-4277-45a8-9885-c105ee314cfd
+2025-12-03 15:03:36,040 [WARNING] [cache-manager] Cache miss for key=user:304, fetching from DB
+2025-12-03 15:03:37,388 [INFO] [db-connection] Executed query in 188ms: SELECT * FROM users WHERE id=382
+2025-12-03 15:03:39,027 [INFO] [api-gateway] Received POST request to /metrics
+2025-12-03 15:03:39,979 [ERROR] [auth-service] Failed to validate credentials for user_id=3742, reason=InvalidSignatureError
+2025-12-03 15:03:41,219 [INFO] [db-connection] Executed query in 113ms: SELECT * FROM users WHERE id=857
+2025-12-03 15:03:42,444 [ERROR] [db-connection] DB connection timeout after 179ms while acquiring from pool_size=33
+2025-12-03 15:03:44,368 [ERROR] [auth-service] Failed to validate credentials for user_id=4399, reason=InvalidSignatureError
+2025-12-03 15:03:45,362 [INFO] [cache-manager] Cache hit for key=user:197
+2025-12-03 15:03:46,278 [INFO] [api-gateway] Received GET request to /api/v1/login
+2025-12-03 15:03:47,088 [WARNING] [cache-manager] Cache miss for key=user:336, fetching from DB
+2025-12-03 15:03:48,466 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=0ea07272-a2a5-4cc6-a179-4f96fff29fb7
+2025-12-03 15:03:48,991 [ERROR] [auth-service] Failed to validate credentials for user_id=2911, reason=InvalidSignatureError
+2025-12-03 15:03:50,907 [INFO] [kafka-producer] Produced message to topic=user-activity offset=7671
+2025-12-03 15:03:51,951 [INFO] [db-connection] Executed query in 128ms: SELECT * FROM users WHERE id=1428
+2025-12-03 15:03:53,497 [INFO] [auth-service] User login success user_id=3862 session_id=682acb70-1a80-47f9-bfb3-aa0927acf4e6
+2025-12-03 15:03:54,067 [INFO] [db-connection] Executed query in 148ms: SELECT * FROM users WHERE id=365
+2025-12-03 15:03:54,458 [INFO] [db-connection] Executed query in 23ms: SELECT * FROM users WHERE id=1746
+2025-12-03 15:03:55,813 [WARNING] [cache-manager] Cache miss for key=user:486, fetching from DB
+2025-12-03 15:03:56,258 [INFO] [kafka-producer] Produced message to topic=user-activity offset=1442
+2025-12-03 15:03:57,284 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 15:03:58,149 [INFO] [cache-manager] Cache hit for key=user:116
+2025-12-03 15:04:00,270 [INFO] [db-connection] Executed query in 108ms: SELECT * FROM users WHERE id=133
+2025-12-03 15:04:02,171 [INFO] [cache-manager] Cache hit for key=user:301
+2025-12-03 15:04:03,710 [INFO] [cache-manager] Cache hit for key=user:111
+2025-12-03 15:04:05,258 [ERROR] [db-connection] Deadlock detected in transaction_id=3466a29a1a84, rolling back
+2025-12-03 15:04:06,160 [ERROR] [db-connection] Deadlock detected in transaction_id=a5e7824cd8e3, rolling back
+2025-12-03 15:04:07,609 [INFO] [kafka-producer] Produced message to topic=notifications offset=8270
+2025-12-03 15:04:08,453 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/user (status=504)
+2025-12-03 15:04:09,017 [WARNING] [db-connection] Connection pool exhausted, waiting threads=594
+2025-12-03 15:04:10,523 [ERROR] [api-gateway] Upstream service unavailable: /health (status=502)
+2025-12-03 15:04:11,419 [INFO] [kafka-producer] Produced message to topic=order-stream offset=7399
+2025-12-03 15:04:13,299 [INFO] [api-gateway] Received POST request to /api/v1/login
+2025-12-03 15:04:13,985 [ERROR] [api-gateway] Upstream service unavailable: /metrics (status=502)
+2025-12-03 15:04:15,226 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:04:15,899 [WARNING] [api-gateway] Slow API response 2023ms for endpoint /health
+2025-12-03 15:04:17,344 [INFO] [kafka-producer] Produced message to topic=order-stream offset=2648
+2025-12-03 15:04:18,984 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 15:04:20,435 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 15:04:21,347 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=b218a0f1-51c4-4a08-bd8c-d0a39fb7ecaf
+2025-12-03 15:04:22,388 [ERROR] [auth-service] Failed to validate credentials for user_id=4765, reason=InvalidSignatureError
+2025-12-03 15:04:23,950 [INFO] [kafka-producer] Produced message to topic=order-stream offset=2821
+2025-12-03 15:04:25,208 [WARNING] [auth-service] JWT token expired for user_id=1421
+2025-12-03 15:04:26,496 [INFO] [auth-service] User login success user_id=3223 session_id=eeb5567f-2c6b-4417-81a5-10c55a445777
+2025-12-03 15:04:27,083 [WARNING] [auth-service] JWT token expired for user_id=2874
+2025-12-03 15:04:28,873 [ERROR] [db-connection] Deadlock detected in transaction_id=a25fd8385c45, rolling back
+2025-12-03 15:04:30,703 [ERROR] [db-connection] Deadlock detected in transaction_id=dab9f237ad1b, rolling back
+2025-12-03 15:04:32,337 [WARNING] [auth-service] JWT token expired for user_id=2743
+2025-12-03 15:04:34,286 [ERROR] [db-connection] Deadlock detected in transaction_id=3bca5651489d, rolling back
+2025-12-03 15:04:35,985 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:04:36,466 [ERROR] [db-connection] Deadlock detected in transaction_id=3903ca486ab3, rolling back
+2025-12-03 15:04:37,434 [ERROR] [cache-manager] Redis connection error: BrokenPipeError
+2025-12-03 15:04:37,856 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=7212c680-d90e-4291-8ea9-39796671b3ae
+2025-12-03 15:04:39,501 [ERROR] [db-connection] Deadlock detected in transaction_id=f2a7fe21c039, rolling back
+2025-12-03 15:04:40,492 [WARNING] [auth-service] JWT token expired for user_id=1358
+2025-12-03 15:04:41,652 [INFO] [api-gateway] Received PATCH request to /metrics
+2025-12-03 15:04:41,956 [INFO] [kafka-producer] Produced message to topic=auth-events offset=3664
+2025-12-03 15:04:42,687 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 15:04:44,525 [ERROR] [kafka-producer] Failed to send message to topic=user-activity, error=TimeoutException
+2025-12-03 15:04:46,044 [INFO] [api-gateway] Received DELETE request to /metrics
+2025-12-03 15:04:47,987 [INFO] [auth-service] User login success user_id=3550 session_id=da3bafb3-d095-4d4c-a90c-05054783c1b7
+2025-12-03 15:04:49,492 [ERROR] [kafka-producer] Failed to send message to topic=user-activity, error=TimeoutException
+2025-12-03 15:04:50,776 [WARNING] [cache-manager] Cache miss for key=user:183, fetching from DB
+2025-12-03 15:04:51,078 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=c52462f1-935d-4148-8197-6e5b5e46730d
+2025-12-03 15:04:52,844 [WARNING] [cache-manager] Cache miss for key=user:273, fetching from DB
+2025-12-03 15:04:54,436 [WARNING] [cache-manager] Cache miss for key=user:282, fetching from DB
+2025-12-03 15:04:55,745 [INFO] [auth-service] User login success user_id=4889 session_id=8e258c8f-1522-47c9-9124-625f89740373
+2025-12-03 15:04:57,002 [WARNING] [cache-manager] Cache miss for key=user:473, fetching from DB
+2025-12-03 15:04:58,954 [ERROR] [auth-service] Failed to validate credentials for user_id=1428, reason=InvalidSignatureError
+2025-12-03 15:04:59,481 [WARNING] [api-gateway] Slow API response 1737ms for endpoint /api/v1/user
+2025-12-03 15:05:00,364 [ERROR] [db-connection] Deadlock detected in transaction_id=e861fe8c4145, rolling back
+2025-12-03 15:05:00,905 [WARNING] [api-gateway] Slow API response 1082ms for endpoint /api/v1/user
+2025-12-03 15:05:01,788 [INFO] [kafka-producer] Produced message to topic=order-stream offset=3020
+2025-12-03 15:05:03,028 [ERROR] [db-connection] Deadlock detected in transaction_id=0a8a06bff802, rolling back
+2025-12-03 15:05:04,188 [WARNING] [db-connection] Connection pool exhausted, waiting threads=271
+2025-12-03 15:05:05,797 [ERROR] [cache-manager] Redis connection error: BrokenPipeError
+2025-12-03 15:05:07,424 [INFO] [auth-service] User login success user_id=2215 session_id=efd4b430-91f9-44da-87c1-07992cdc3376
+2025-12-03 15:05:07,998 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 15:05:08,702 [WARNING] [db-connection] Connection pool exhausted, waiting threads=298
+2025-12-03 15:05:09,212 [WARNING] [auth-service] JWT token expired for user_id=1484
+2025-12-03 15:05:11,019 [INFO] [auth-service] User login success user_id=3133 session_id=f8012a5f-09b4-49e7-9f21-1114b0282de4
+2025-12-03 15:05:12,948 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 15:05:14,342 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=32a04528-2db6-45bf-9521-3de00cf402cb
+2025-12-03 15:05:15,643 [WARNING] [db-connection] Connection pool exhausted, waiting threads=114
+2025-12-03 15:05:17,534 [ERROR] [auth-service] Failed to validate credentials for user_id=2150, reason=InvalidSignatureError
+2025-12-03 15:05:19,173 [ERROR] [cache-manager] Redis connection error: ConnectionRefusedError
+2025-12-03 15:05:20,411 [INFO] [api-gateway] Received POST request to /api/v1/orders
+2025-12-03 15:05:21,198 [WARNING] [db-connection] Connection pool exhausted, waiting threads=632
+2025-12-03 15:05:23,146 [INFO] [kafka-producer] Produced message to topic=auth-events offset=2237
+2025-12-03 15:05:23,835 [WARNING] [cache-manager] Cache miss for key=user:35, fetching from DB
+2025-12-03 15:05:24,715 [INFO] [cache-manager] Cache hit for key=user:452
+2025-12-03 15:05:26,148 [WARNING] [db-connection] Connection pool exhausted, waiting threads=217
+2025-12-03 15:05:27,157 [INFO] [db-connection] Executed query in 182ms: SELECT * FROM users WHERE id=1476
+2025-12-03 15:05:27,748 [INFO] [api-gateway] Received PATCH request to /health
+2025-12-03 15:05:29,285 [WARNING] [api-gateway] Slow API response 1408ms for endpoint /api/v1/user
+2025-12-03 15:05:30,280 [INFO] [db-connection] Executed query in 35ms: SELECT * FROM users WHERE id=426
+2025-12-03 15:05:32,134 [ERROR] [auth-service] Failed to validate credentials for user_id=1568, reason=InvalidSignatureError
+2025-12-03 15:05:33,411 [INFO] [auth-service] User login success user_id=2020 session_id=a58c0d83-f85c-4859-bda4-efbb3fa75437
+2025-12-03 15:05:35,372 [INFO] [kafka-producer] Produced message to topic=auth-events offset=3296
+2025-12-03 15:05:36,301 [WARNING] [auth-service] JWT token expired for user_id=1777
+2025-12-03 15:05:38,261 [ERROR] [kafka-producer] Failed to send message to topic=user-activity, error=TimeoutException
+2025-12-03 15:05:39,892 [INFO] [api-gateway] Received POST request to /metrics
+2025-12-03 15:05:40,306 [ERROR] [kafka-producer] Failed to send message to topic=user-activity, error=TimeoutException
+2025-12-03 15:05:40,663 [INFO] [cache-manager] Cache hit for key=user:225
+2025-12-03 15:05:42,079 [WARNING] [auth-service] JWT token expired for user_id=4512
+2025-12-03 15:05:42,414 [ERROR] [db-connection] Deadlock detected in transaction_id=60e9d1b138c5, rolling back
+2025-12-03 15:05:44,038 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=886a31d9-1bad-4a6e-92cc-9ac147e2bfef
+2025-12-03 15:05:44,678 [INFO] [db-connection] Executed query in 55ms: SELECT * FROM users WHERE id=267
+2025-12-03 15:05:45,749 [ERROR] [auth-service] Failed to validate credentials for user_id=1891, reason=InvalidSignatureError
+2025-12-03 15:05:47,453 [WARNING] [db-connection] Connection pool exhausted, waiting threads=788
+2025-12-03 15:05:48,246 [INFO] [cache-manager] Cache hit for key=user:479
+2025-12-03 15:05:50,245 [INFO] [db-connection] Executed query in 183ms: SELECT * FROM users WHERE id=512
+2025-12-03 15:05:50,575 [WARNING] [cache-manager] Cache miss for key=user:380, fetching from DB
+2025-12-03 15:05:50,984 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=6ff73cb1-fce0-450f-ba79-0db659538f75
+2025-12-03 15:05:51,538 [ERROR] [cache-manager] Redis connection error: BrokenPipeError
+2025-12-03 15:05:53,474 [WARNING] [auth-service] JWT token expired for user_id=3864
+2025-12-03 15:05:54,010 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 15:05:54,486 [WARNING] [auth-service] JWT token expired for user_id=2193
+2025-12-03 15:05:55,480 [WARNING] [api-gateway] Slow API response 2855ms for endpoint /api/v1/orders
+2025-12-03 15:05:55,836 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/login (status=502)
+2025-12-03 15:05:56,695 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 15:05:57,834 [INFO] [kafka-producer] Produced message to topic=user-activity offset=7708
+2025-12-03 15:05:58,375 [ERROR] [kafka-producer] Failed to send message to topic=order-stream, error=TimeoutException
+2025-12-03 15:05:59,163 [INFO] [api-gateway] Received POST request to /api/v1/login
+2025-12-03 15:05:59,576 [WARNING] [db-connection] Connection pool exhausted, waiting threads=390
+2025-12-03 15:06:01,318 [ERROR] [auth-service] Failed to validate credentials for user_id=1457, reason=InvalidSignatureError
+2025-12-03 15:06:02,277 [INFO] [api-gateway] Received DELETE request to /metrics
+2025-12-03 15:06:04,140 [WARNING] [auth-service] JWT token expired for user_id=1679
+2025-12-03 15:06:06,087 [ERROR] [api-gateway] Upstream service unavailable: /metrics (status=503)
+2025-12-03 15:06:08,027 [ERROR] [db-connection] Deadlock detected in transaction_id=6d93ec482741, rolling back
+2025-12-03 15:06:08,702 [INFO] [cache-manager] Cache hit for key=user:408
+2025-12-03 15:06:09,674 [ERROR] [db-connection] Deadlock detected in transaction_id=ce09414df8a2, rolling back
+2025-12-03 15:06:10,701 [ERROR] [kafka-producer] Failed to send message to topic=user-activity, error=TimeoutException
+2025-12-03 15:06:11,658 [INFO] [cache-manager] Cache hit for key=user:232
+2025-12-03 15:06:13,360 [WARNING] [auth-service] JWT token expired for user_id=4827
+2025-12-03 15:06:15,032 [ERROR] [kafka-producer] Failed to send message to topic=order-stream, error=TimeoutException
+2025-12-03 15:06:16,721 [WARNING] [api-gateway] Slow API response 651ms for endpoint /api/v1/orders
+2025-12-03 15:06:18,285 [ERROR] [db-connection] DB connection timeout after 516ms while acquiring from pool_size=12
+2025-12-03 15:06:19,091 [ERROR] [kafka-producer] Failed to send message to topic=order-stream, error=TimeoutException
+2025-12-03 15:06:20,825 [WARNING] [api-gateway] Slow API response 2381ms for endpoint /api/v1/orders
+2025-12-03 15:06:22,276 [ERROR] [db-connection] Deadlock detected in transaction_id=f0152e5c16ff, rolling back
+2025-12-03 15:06:24,203 [WARNING] [api-gateway] Slow API response 2172ms for endpoint /api/v1/user
+2025-12-03 15:06:24,659 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 15:06:25,168 [INFO] [db-connection] Executed query in 44ms: SELECT * FROM users WHERE id=1428
+2025-12-03 15:06:26,644 [ERROR] [api-gateway] Upstream service unavailable: /metrics (status=504)
+2025-12-03 15:06:27,143 [ERROR] [cache-manager] Redis connection error: ConnectionRefusedError
+2025-12-03 15:06:27,721 [ERROR] [db-connection] DB connection timeout after 1716ms while acquiring from pool_size=43
+2025-12-03 15:06:45,092 [ERROR] [db-connection] DB connection timeout after 646ms while acquiring from pool_size=19
+2025-12-03 15:06:45,599 [WARNING] [cache-manager] Cache miss for key=user:284, fetching from DB
+2025-12-03 15:06:45,973 [ERROR] [cache-manager] Redis connection error: ConnectionRefusedError
+2025-12-03 15:06:46,696 [INFO] [auth-service] User login success user_id=3214 session_id=6b58d532-d876-412f-a19b-2ed75a278ea9
+2025-12-03 15:06:48,657 [ERROR] [db-connection] DB connection timeout after 1737ms while acquiring from pool_size=23
+2025-12-03 15:06:49,413 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=f4fd4eaa-5cc4-450d-a71f-f18fe591b0b7
+2025-12-03 15:06:50,957 [INFO] [db-connection] Executed query in 10ms: SELECT * FROM users WHERE id=1729
+2025-12-03 15:06:52,301 [WARNING] [cache-manager] Cache miss for key=user:350, fetching from DB
+2025-12-03 15:06:53,054 [ERROR] [auth-service] Failed to validate credentials for user_id=3413, reason=InvalidSignatureError
+2025-12-03 15:06:54,290 [WARNING] [db-connection] Connection pool exhausted, waiting threads=805
+2025-12-03 15:06:55,059 [ERROR] [db-connection] DB connection timeout after 199ms while acquiring from pool_size=30
+2025-12-03 15:06:56,856 [WARNING] [cache-manager] Cache miss for key=user:496, fetching from DB
+2025-12-03 15:06:58,074 [INFO] [cache-manager] Cache hit for key=user:437
+2025-12-03 15:06:58,657 [INFO] [cache-manager] Cache hit for key=user:150
+2025-12-03 15:07:00,433 [INFO] [auth-service] User login success user_id=3489 session_id=e92fd4b7-d424-44aa-a900-c3945a28f727
+2025-12-03 15:07:01,866 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 15:07:03,483 [INFO] [kafka-producer] Produced message to topic=user-activity offset=6265
+2025-12-03 15:07:04,463 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=10adada2-7875-4aaf-b744-0f2ffcb0dd80
+2025-12-03 15:07:05,777 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:07:06,139 [WARNING] [db-connection] Connection pool exhausted, waiting threads=999
+2025-12-03 15:07:07,698 [WARNING] [db-connection] Connection pool exhausted, waiting threads=922
+2025-12-03 15:07:08,083 [ERROR] [cache-manager] Redis connection error: BrokenPipeError
+2025-12-03 15:07:08,508 [INFO] [api-gateway] Received POST request to /api/v1/orders
+2025-12-03 15:07:09,592 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/orders (status=504)
+2025-12-03 15:07:10,607 [ERROR] [db-connection] Deadlock detected in transaction_id=78674a69561a, rolling back
+2025-12-03 15:07:11,148 [INFO] [api-gateway] Received DELETE request to /api/v1/orders
+2025-12-03 15:07:12,164 [WARNING] [api-gateway] Slow API response 1365ms for endpoint /health
+2025-12-03 15:07:13,011 [INFO] [cache-manager] Cache hit for key=user:223
+2025-12-03 15:07:14,325 [WARNING] [api-gateway] Slow API response 640ms for endpoint /metrics
+2025-12-03 15:07:15,450 [ERROR] [cache-manager] Redis connection error: BrokenPipeError
+2025-12-03 15:07:16,137 [ERROR] [kafka-producer] Failed to send message to topic=order-stream, error=TimeoutException
+2025-12-03 15:07:18,038 [INFO] [cache-manager] Cache hit for key=user:183
+2025-12-03 15:07:18,650 [INFO] [kafka-producer] Produced message to topic=notifications offset=8933
+2025-12-03 15:07:20,441 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 15:07:21,380 [WARNING] [db-connection] Connection pool exhausted, waiting threads=654
+2025-12-03 15:07:23,258 [ERROR] [auth-service] Failed to validate credentials for user_id=3867, reason=InvalidSignatureError
+2025-12-03 15:07:23,750 [WARNING] [cache-manager] Cache miss for key=user:329, fetching from DB
+2025-12-03 15:07:25,534 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 15:07:26,090 [INFO] [auth-service] User login success user_id=4307 session_id=8bc2980a-c543-4c34-804c-4422fa748131
+2025-12-03 15:07:26,964 [ERROR] [auth-service] Failed to validate credentials for user_id=1405, reason=InvalidSignatureError
+2025-12-03 15:07:28,530 [WARNING] [cache-manager] Cache miss for key=user:345, fetching from DB
+2025-12-03 15:07:30,248 [ERROR] [auth-service] Failed to validate credentials for user_id=4576, reason=InvalidSignatureError
+2025-12-03 15:07:30,805 [ERROR] [api-gateway] Upstream service unavailable: /health (status=502)
+2025-12-03 15:07:32,515 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 15:07:34,457 [WARNING] [api-gateway] Slow API response 478ms for endpoint /metrics
+2025-12-03 15:07:35,622 [ERROR] [db-connection] DB connection timeout after 1526ms while acquiring from pool_size=50
+2025-12-03 15:07:37,558 [INFO] [kafka-producer] Produced message to topic=order-stream offset=3368
+2025-12-03 15:07:38,833 [WARNING] [cache-manager] Cache miss for key=user:350, fetching from DB
+2025-12-03 15:07:39,345 [ERROR] [db-connection] DB connection timeout after 1690ms while acquiring from pool_size=29
+2025-12-03 15:07:40,549 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 15:07:41,245 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=b9a2af5f-76c6-4969-968c-1a14a5ce957b
+2025-12-03 15:07:42,345 [ERROR] [db-connection] DB connection timeout after 1846ms while acquiring from pool_size=31
+2025-12-03 15:07:43,541 [INFO] [api-gateway] Received DELETE request to /health
+2025-12-03 15:07:44,019 [ERROR] [db-connection] DB connection timeout after 700ms while acquiring from pool_size=18
+2025-12-03 15:07:45,822 [ERROR] [kafka-producer] Failed to send message to topic=user-activity, error=TimeoutException
+2025-12-03 15:07:46,734 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=b694c46d-18b4-454c-b39b-011b3a80f5c6
+2025-12-03 15:07:47,238 [ERROR] [db-connection] DB connection timeout after 1848ms while acquiring from pool_size=50
+2025-12-03 15:07:47,595 [INFO] [api-gateway] Received PATCH request to /metrics
+2025-12-03 15:07:49,538 [INFO] [db-connection] Executed query in 25ms: SELECT * FROM users WHERE id=1990
+2025-12-03 15:07:50,425 [WARNING] [cache-manager] Cache miss for key=user:129, fetching from DB
+2025-12-03 15:07:51,441 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:07:51,911 [WARNING] [db-connection] Connection pool exhausted, waiting threads=438
+2025-12-03 15:07:52,305 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/login (status=504)
+2025-12-03 15:07:54,150 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/user (status=504)
+2025-12-03 15:07:55,703 [ERROR] [db-connection] DB connection timeout after 549ms while acquiring from pool_size=12
+2025-12-03 15:07:56,042 [WARNING] [api-gateway] Slow API response 2044ms for endpoint /api/v1/orders
+2025-12-03 15:07:58,034 [WARNING] [auth-service] JWT token expired for user_id=1128
+2025-12-03 15:07:59,185 [ERROR] [db-connection] Deadlock detected in transaction_id=64cefd3cbd2c, rolling back
+2025-12-03 15:07:59,808 [WARNING] [cache-manager] Cache miss for key=user:439, fetching from DB
+2025-12-03 15:08:01,168 [WARNING] [cache-manager] Cache miss for key=user:111, fetching from DB
+2025-12-03 15:08:01,611 [WARNING] [auth-service] JWT token expired for user_id=2610
+2025-12-03 15:08:02,445 [INFO] [db-connection] Executed query in 54ms: SELECT * FROM users WHERE id=368
+2025-12-03 15:08:04,403 [INFO] [auth-service] User login success user_id=3709 session_id=855ff2e3-5348-41ca-9c90-051db7199a95
+2025-12-03 15:08:04,794 [ERROR] [api-gateway] Upstream service unavailable: /health (status=503)
+2025-12-03 15:08:05,633 [ERROR] [cache-manager] Redis connection error: ConnectionRefusedError
+2025-12-03 15:08:06,212 [INFO] [auth-service] User login success user_id=1525 session_id=5fe205cb-eea9-492e-a114-294698708642
+2025-12-03 15:08:08,177 [WARNING] [cache-manager] Cache miss for key=user:89, fetching from DB
+2025-12-03 15:08:08,598 [WARNING] [cache-manager] Cache miss for key=user:247, fetching from DB
+2025-12-03 15:08:10,221 [ERROR] [db-connection] DB connection timeout after 1708ms while acquiring from pool_size=30
+2025-12-03 15:08:10,961 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=2fc09280-3bfc-4b98-91e6-69475608bd3f
+2025-12-03 15:08:11,889 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=3a35bcb7-a1ac-4f63-82ec-40b8dea22f8c
+2025-12-03 15:08:12,833 [INFO] [auth-service] User login success user_id=4474 session_id=85d74990-eba4-448c-8214-272235b96966
+2025-12-03 15:08:13,946 [WARNING] [auth-service] JWT token expired for user_id=2502
+2025-12-03 15:08:15,305 [INFO] [cache-manager] Cache hit for key=user:416
+2025-12-03 15:08:15,638 [ERROR] [api-gateway] Upstream service unavailable: /metrics (status=503)
+2025-12-03 15:08:16,438 [ERROR] [auth-service] Failed to validate credentials for user_id=2233, reason=InvalidSignatureError
+2025-12-03 15:08:18,285 [WARNING] [api-gateway] Slow API response 612ms for endpoint /api/v1/user
+2025-12-03 15:08:19,585 [WARNING] [db-connection] Connection pool exhausted, waiting threads=539
+2025-12-03 15:08:20,363 [INFO] [kafka-producer] Produced message to topic=order-stream offset=6896
+2025-12-03 15:08:22,171 [ERROR] [db-connection] Deadlock detected in transaction_id=a31dc8f8176a, rolling back
+2025-12-03 15:08:23,069 [ERROR] [db-connection] Deadlock detected in transaction_id=e48e3610627b, rolling back
+2025-12-03 15:08:23,724 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=6b3e17ed-f538-4385-b409-7d745fe041af
+2025-12-03 15:08:25,707 [ERROR] [db-connection] DB connection timeout after 714ms while acquiring from pool_size=22
+2025-12-03 15:08:26,505 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 15:08:27,992 [WARNING] [db-connection] Connection pool exhausted, waiting threads=437
+2025-12-03 15:08:29,000 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=26e157e9-79ce-4fed-bc22-21a4ebc96433
+2025-12-03 15:08:29,877 [ERROR] [db-connection] DB connection timeout after 717ms while acquiring from pool_size=9
+2025-12-03 15:08:30,657 [WARNING] [api-gateway] Slow API response 456ms for endpoint /health
+2025-12-03 15:08:31,029 [INFO] [auth-service] User login success user_id=3702 session_id=11e13fee-cdab-4afb-8e24-a3041759f5f8
+2025-12-03 15:08:32,801 [INFO] [auth-service] User login success user_id=4928 session_id=f5cbb7c7-d9a5-437c-9cfd-9190c1312884
+2025-12-03 15:08:33,217 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=f44e47cd-7cb0-4420-83dd-b40eccb3447e
+2025-12-03 15:08:35,202 [ERROR] [db-connection] DB connection timeout after 478ms while acquiring from pool_size=50
+2025-12-03 15:08:36,984 [INFO] [api-gateway] Received POST request to /api/v1/login
+2025-12-03 15:08:38,423 [WARNING] [auth-service] JWT token expired for user_id=4827
+2025-12-03 15:08:39,626 [INFO] [auth-service] User login success user_id=1674 session_id=8197f237-c3da-4ec8-95d0-4541eb13a273
+2025-12-03 15:08:40,657 [ERROR] [db-connection] Deadlock detected in transaction_id=87bbaeb47fbf, rolling back
+2025-12-03 15:08:42,552 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=e989fee1-a8bd-4177-abdb-e668e277fb96
+2025-12-03 15:08:43,986 [ERROR] [cache-manager] Redis connection error: BrokenPipeError
+2025-12-03 15:08:44,517 [WARNING] [api-gateway] Slow API response 1608ms for endpoint /api/v1/orders
+2025-12-03 15:08:46,074 [WARNING] [api-gateway] Slow API response 1338ms for endpoint /health
+2025-12-03 15:08:46,817 [INFO] [kafka-producer] Produced message to topic=user-activity offset=9094
+2025-12-03 15:08:47,646 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=4407a770-df6f-42db-8a7f-1087ae904988
+2025-12-03 15:08:49,372 [ERROR] [db-connection] Deadlock detected in transaction_id=64838dfa07c9, rolling back
+2025-12-03 15:08:50,114 [WARNING] [db-connection] Connection pool exhausted, waiting threads=276
+2025-12-03 15:08:51,424 [WARNING] [cache-manager] Cache miss for key=user:211, fetching from DB
+2025-12-03 15:08:52,444 [WARNING] [auth-service] JWT token expired for user_id=1624
+2025-12-03 15:08:52,809 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=5587c2b0-abcb-48b4-a38e-fed84a722f0c
+2025-12-03 15:08:54,595 [INFO] [auth-service] User login success user_id=2409 session_id=a545e883-2aa8-4151-abaf-8da816f5d7f3
+2025-12-03 15:08:55,866 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 15:08:56,827 [INFO] [kafka-producer] Produced message to topic=user-activity offset=9161
+2025-12-03 15:08:57,408 [INFO] [kafka-producer] Produced message to topic=user-activity offset=1037
+2025-12-03 15:08:58,237 [ERROR] [db-connection] DB connection timeout after 1931ms while acquiring from pool_size=37
+2025-12-03 15:08:59,457 [ERROR] [db-connection] DB connection timeout after 1478ms while acquiring from pool_size=48
+2025-12-03 15:09:00,583 [INFO] [api-gateway] Received GET request to /api/v1/orders
+2025-12-03 15:09:01,493 [ERROR] [api-gateway] Upstream service unavailable: /metrics (status=503)
+2025-12-03 15:09:02,191 [INFO] [kafka-producer] Produced message to topic=notifications offset=6907
+2025-12-03 15:09:03,576 [ERROR] [db-connection] Deadlock detected in transaction_id=baf4ac1188bc, rolling back
+2025-12-03 15:09:05,377 [WARNING] [api-gateway] Slow API response 366ms for endpoint /metrics
+2025-12-03 15:09:06,284 [WARNING] [cache-manager] Cache miss for key=user:86, fetching from DB
+2025-12-03 15:09:07,971 [WARNING] [db-connection] Connection pool exhausted, waiting threads=923
+2025-12-03 15:09:08,989 [INFO] [auth-service] User login success user_id=2561 session_id=b7941696-5f4d-4e3f-9d0f-e992c72567dc
+2025-12-03 15:09:10,807 [ERROR] [db-connection] DB connection timeout after 805ms while acquiring from pool_size=8
+2025-12-03 15:09:11,286 [WARNING] [auth-service] JWT token expired for user_id=3581
+2025-12-03 15:09:13,036 [INFO] [db-connection] Executed query in 177ms: SELECT * FROM users WHERE id=1797
+2025-12-03 15:09:14,799 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:09:15,566 [WARNING] [auth-service] JWT token expired for user_id=4143
+2025-12-03 15:09:17,363 [ERROR] [db-connection] Deadlock detected in transaction_id=9c7a8c71fcee, rolling back
+2025-12-03 15:09:17,933 [INFO] [kafka-producer] Produced message to topic=notifications offset=9923
+2025-12-03 15:09:18,918 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=639265ef-86b5-4dd1-9441-4ff07556efb7
+2025-12-03 15:09:20,120 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=e422a568-2bd7-426b-8d25-5b94472130f3
+2025-12-03 15:09:21,895 [ERROR] [cache-manager] Redis connection error: TimeoutError
+2025-12-03 15:09:23,503 [WARNING] [api-gateway] Slow API response 2460ms for endpoint /api/v1/user
+2025-12-03 15:09:23,972 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/orders (status=504)
+2025-12-03 15:09:24,833 [INFO] [auth-service] User login success user_id=2806 session_id=a455934e-2b5a-4969-91f5-52a3db30e847
+2025-12-03 15:09:26,810 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:09:28,358 [INFO] [auth-service] User login success user_id=3080 session_id=6a8a399b-554e-4f5f-b770-48b703fa69f8
+2025-12-03 15:09:29,900 [WARNING] [api-gateway] Slow API response 1409ms for endpoint /metrics
+2025-12-03 15:09:31,810 [WARNING] [auth-service] JWT token expired for user_id=4492
+2025-12-03 15:09:32,501 [WARNING] [api-gateway] Slow API response 1881ms for endpoint /metrics
+2025-12-03 15:09:34,333 [WARNING] [cache-manager] Cache miss for key=user:345, fetching from DB
+2025-12-03 15:09:36,266 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 15:09:37,480 [INFO] [db-connection] Executed query in 105ms: SELECT * FROM users WHERE id=1294
+2025-12-03 15:09:38,119 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=a302d11e-ecd6-4467-b56b-4eb83c011ab5
+2025-12-03 15:09:39,062 [ERROR] [auth-service] Failed to validate credentials for user_id=4874, reason=InvalidSignatureError
+2025-12-03 15:09:40,770 [INFO] [kafka-producer] Produced message to topic=user-activity offset=3944
+2025-12-03 15:09:41,299 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 15:09:41,646 [ERROR] [auth-service] Failed to validate credentials for user_id=3602, reason=InvalidSignatureError
+2025-12-03 15:09:42,428 [WARNING] [cache-manager] Cache miss for key=user:244, fetching from DB
+2025-12-03 15:09:44,212 [ERROR] [db-connection] Deadlock detected in transaction_id=64dd79b9193d, rolling back
+2025-12-03 15:09:45,292 [INFO] [kafka-producer] Produced message to topic=notifications offset=7688
+2025-12-03 15:09:46,524 [WARNING] [auth-service] JWT token expired for user_id=2899
+2025-12-03 15:09:48,394 [ERROR] [db-connection] Deadlock detected in transaction_id=34a2d73e69f6, rolling back
+2025-12-03 15:09:49,658 [INFO] [db-connection] Executed query in 87ms: SELECT * FROM users WHERE id=677
+2025-12-03 15:09:50,622 [INFO] [db-connection] Executed query in 36ms: SELECT * FROM users WHERE id=163
+2025-12-03 15:09:52,205 [WARNING] [auth-service] JWT token expired for user_id=2676
+2025-12-03 15:09:53,760 [WARNING] [api-gateway] Slow API response 622ms for endpoint /metrics
+2025-12-03 15:09:54,423 [INFO] [kafka-producer] Produced message to topic=auth-events offset=6179
+2025-12-03 15:09:56,353 [ERROR] [api-gateway] Upstream service unavailable: /health (status=504)
+2025-12-03 15:09:57,922 [INFO] [cache-manager] Cache hit for key=user:322
+2025-12-03 15:09:58,355 [INFO] [cache-manager] Cache hit for key=user:317
+2025-12-03 15:09:58,910 [WARNING] [db-connection] Connection pool exhausted, waiting threads=838
+2025-12-03 15:10:00,784 [WARNING] [cache-manager] Cache miss for key=user:23, fetching from DB
+2025-12-03 15:10:01,497 [WARNING] [api-gateway] Slow API response 2962ms for endpoint /api/v1/user
+2025-12-03 15:10:03,175 [INFO] [kafka-producer] Produced message to topic=auth-events offset=5628
+2025-12-03 15:10:03,520 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/login (status=503)
+2025-12-03 15:10:04,929 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=950039a9-e256-4aa8-81b0-60f1c6cd60b3
+2025-12-03 15:10:05,976 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/orders (status=503)
+2025-12-03 15:10:07,308 [WARNING] [db-connection] Connection pool exhausted, waiting threads=267
+2025-12-03 15:10:07,894 [INFO] [api-gateway] Received DELETE request to /api/v1/orders
+2025-12-03 15:10:09,412 [ERROR] [api-gateway] Upstream service unavailable: /metrics (status=504)
+2025-12-03 15:10:10,921 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=0eb2a3ec-2073-49b2-8966-ae8a30e684d9
+2025-12-03 15:10:11,844 [WARNING] [cache-manager] Cache miss for key=user:8, fetching from DB
+2025-12-03 15:10:12,584 [INFO] [auth-service] User login success user_id=2602 session_id=44ed0e03-c272-4034-ae0f-814b81ef125c
+2025-12-03 15:10:13,920 [INFO] [kafka-producer] Produced message to topic=auth-events offset=2891
+2025-12-03 15:10:14,280 [INFO] [db-connection] Executed query in 175ms: SELECT * FROM users WHERE id=322
+2025-12-03 15:10:14,596 [INFO] [kafka-producer] Produced message to topic=order-stream offset=1866
+2025-12-03 15:10:49,455 [ERROR] [cache-manager] Redis connection error: ConnectionRefusedError
+2025-12-03 15:10:49,878 [ERROR] [db-connection] DB connection timeout after 1405ms while acquiring from pool_size=29
+2025-12-03 15:10:50,302 [INFO] [cache-manager] Cache hit for key=user:490
+2025-12-03 15:10:50,722 [INFO] [api-gateway] Received GET request to /api/v1/orders
+2025-12-03 15:10:51,067 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:10:51,909 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/orders (status=503)
+2025-12-03 15:10:53,782 [ERROR] [db-connection] Deadlock detected in transaction_id=aaf84f075690, rolling back
+2025-12-03 15:10:54,867 [ERROR] [cache-manager] Redis connection error: ConnectionRefusedError
+2025-12-03 15:10:56,552 [INFO] [api-gateway] Received PATCH request to /metrics
+2025-12-03 15:10:57,580 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 15:10:58,968 [WARNING] [auth-service] JWT token expired for user_id=2077
+2025-12-03 15:10:59,993 [WARNING] [cache-manager] Cache miss for key=user:388, fetching from DB
+2025-12-03 15:11:00,469 [WARNING] [auth-service] JWT token expired for user_id=4927
+2025-12-03 15:11:01,912 [ERROR] [db-connection] DB connection timeout after 914ms while acquiring from pool_size=23
+2025-12-03 15:11:03,138 [ERROR] [db-connection] Deadlock detected in transaction_id=e01d3ce62832, rolling back
+2025-12-03 15:11:04,032 [ERROR] [api-gateway] Upstream service unavailable: /metrics (status=502)
+2025-12-03 15:11:05,325 [INFO] [cache-manager] Cache hit for key=user:492
+2025-12-03 15:11:06,968 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=5de1236a-947d-4448-919c-138b9cd8033c
+2025-12-03 15:11:07,928 [INFO] [api-gateway] Received DELETE request to /health
+2025-12-03 15:11:09,070 [INFO] [kafka-producer] Produced message to topic=auth-events offset=2701
+2025-12-03 15:11:09,644 [WARNING] [auth-service] JWT token expired for user_id=3027
+2025-12-03 15:11:10,452 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 15:11:11,147 [ERROR] [db-connection] Deadlock detected in transaction_id=3d19faa2ad10, rolling back
+2025-12-03 15:11:12,529 [ERROR] [db-connection] Deadlock detected in transaction_id=e8253fedb508, rolling back
+2025-12-03 15:11:13,404 [INFO] [cache-manager] Cache hit for key=user:261
+2025-12-03 15:11:15,280 [INFO] [db-connection] Executed query in 198ms: SELECT * FROM users WHERE id=1279
+2025-12-03 15:11:17,213 [INFO] [kafka-producer] Produced message to topic=notifications offset=8458
+2025-12-03 15:11:17,990 [INFO] [api-gateway] Received GET request to /api/v1/user
+2025-12-03 15:11:18,873 [WARNING] [cache-manager] Cache miss for key=user:299, fetching from DB
+2025-12-03 15:11:20,186 [ERROR] [db-connection] DB connection timeout after 1110ms while acquiring from pool_size=43
+2025-12-03 15:11:21,113 [WARNING] [auth-service] JWT token expired for user_id=3219
+2025-12-03 15:11:22,145 [INFO] [cache-manager] Cache hit for key=user:329
+2025-12-03 15:11:22,772 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:11:24,262 [INFO] [api-gateway] Received GET request to /health
+2025-12-03 15:11:25,213 [INFO] [kafka-producer] Produced message to topic=auth-events offset=8174
+2025-12-03 15:11:26,088 [INFO] [cache-manager] Cache hit for key=user:318
+2025-12-03 15:11:27,225 [ERROR] [db-connection] Deadlock detected in transaction_id=3c3ea61e2007, rolling back
+2025-12-03 15:11:27,551 [INFO] [cache-manager] Cache hit for key=user:124
+2025-12-03 15:11:28,273 [WARNING] [cache-manager] Cache miss for key=user:51, fetching from DB
+2025-12-03 15:11:28,774 [ERROR] [auth-service] Failed to validate credentials for user_id=4914, reason=InvalidSignatureError
+2025-12-03 15:11:30,722 [INFO] [auth-service] User login success user_id=3010 session_id=475837e5-ee23-4e52-9e07-f84a226cfaaf
+2025-12-03 15:11:31,103 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/user (status=503)
+2025-12-03 15:11:31,707 [WARNING] [cache-manager] Cache miss for key=user:450, fetching from DB
+2025-12-03 15:11:32,406 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=fef1a16b-ed6b-4a62-b6b5-765a13f2edad
+2025-12-03 15:11:33,974 [WARNING] [auth-service] JWT token expired for user_id=1282
+2025-12-03 15:11:35,711 [INFO] [api-gateway] Received DELETE request to /api/v1/login
+2025-12-03 15:11:36,258 [INFO] [kafka-producer] Produced message to topic=user-activity offset=4193
+2025-12-03 15:11:37,440 [INFO] [kafka-producer] Produced message to topic=user-activity offset=1781
+2025-12-03 15:11:38,212 [INFO] [db-connection] Executed query in 52ms: SELECT * FROM users WHERE id=1097
+2025-12-03 15:11:38,913 [INFO] [kafka-producer] Produced message to topic=auth-events offset=5884
+2025-12-03 15:11:40,505 [ERROR] [api-gateway] Upstream service unavailable: /metrics (status=504)
+2025-12-03 15:11:41,652 [INFO] [cache-manager] Cache hit for key=user:154
+2025-12-03 15:11:43,401 [ERROR] [db-connection] Deadlock detected in transaction_id=cae74a3e862f, rolling back
+2025-12-03 15:11:43,799 [WARNING] [cache-manager] Cache miss for key=user:445, fetching from DB
+2025-12-03 15:11:45,478 [INFO] [kafka-producer] Produced message to topic=order-stream offset=5803
+2025-12-03 15:11:46,144 [WARNING] [api-gateway] Slow API response 2784ms for endpoint /api/v1/login
+2025-12-03 15:11:46,694 [INFO] [cache-manager] Cache hit for key=user:472
+2025-12-03 15:11:47,637 [ERROR] [db-connection] Deadlock detected in transaction_id=fd1a5c7d77d7, rolling back
+2025-12-03 15:11:48,358 [INFO] [cache-manager] Cache hit for key=user:270
+2025-12-03 15:11:50,251 [ERROR] [db-connection] Deadlock detected in transaction_id=3ea6bdf9eaf5, rolling back
+2025-12-03 15:11:51,834 [WARNING] [cache-manager] Cache miss for key=user:277, fetching from DB
+2025-12-03 15:11:52,306 [INFO] [cache-manager] Cache hit for key=user:10
+2025-12-03 15:11:53,936 [WARNING] [cache-manager] Cache miss for key=user:145, fetching from DB
+2025-12-03 15:11:55,509 [ERROR] [cache-manager] Redis connection error: ConnectionRefusedError
+2025-12-03 15:11:56,136 [INFO] [auth-service] User login success user_id=4728 session_id=3ce59704-1e98-40ab-8f9a-ab3ab4efa2a0
+2025-12-03 15:11:57,339 [ERROR] [kafka-producer] Failed to send message to topic=auth-events, error=TimeoutException
+2025-12-03 15:11:59,225 [ERROR] [api-gateway] Upstream service unavailable: /metrics (status=504)
+2025-12-03 15:12:00,992 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=9d2f5b6b-37ea-4216-86c8-0fd3e23579d3
+2025-12-03 15:12:01,864 [INFO] [kafka-producer] Produced message to topic=order-stream offset=6772
+2025-12-03 15:12:03,002 [INFO] [db-connection] Executed query in 151ms: SELECT * FROM users WHERE id=1767
+2025-12-03 15:12:04,843 [ERROR] [api-gateway] Upstream service unavailable: /health (status=504)
+2025-12-03 15:12:06,015 [WARNING] [api-gateway] Slow API response 1240ms for endpoint /api/v1/orders
+2025-12-03 15:12:06,355 [INFO] [cache-manager] Cache hit for key=user:478
+2025-12-03 15:12:07,558 [ERROR] [cache-manager] Redis connection error: BrokenPipeError
+2025-12-03 15:12:08,048 [INFO] [cache-manager] Cache hit for key=user:119
+2025-12-03 15:12:09,214 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=7b95e451-eac7-4961-bd8b-70b83d485097
+2025-12-03 15:12:10,031 [INFO] [auth-service] User login success user_id=2981 session_id=4c8d9c4d-8259-43b3-94a7-0640b945136c
+2025-12-03 15:12:11,106 [ERROR] [auth-service] Failed to validate credentials for user_id=4555, reason=InvalidSignatureError
+2025-12-03 15:12:11,659 [ERROR] [cache-manager] Redis connection error: ConnectionRefusedError
+2025-12-03 15:12:12,873 [INFO] [cache-manager] Cache hit for key=user:409
+2025-12-03 15:12:14,201 [ERROR] [db-connection] DB connection timeout after 115ms while acquiring from pool_size=20
+2025-12-03 15:12:15,705 [ERROR] [kafka-producer] Failed to send message to topic=order-stream, error=TimeoutException
+2025-12-03 15:12:17,681 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/user (status=503)
+2025-12-03 15:12:19,161 [ERROR] [db-connection] DB connection timeout after 533ms while acquiring from pool_size=31
+2025-12-03 15:12:20,219 [ERROR] [cache-manager] Redis connection error: InvalidQueryError
+2025-12-03 15:12:21,996 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/user (status=502)
+2025-12-03 15:12:23,077 [INFO] [cache-manager] Cache hit for key=user:410
+2025-12-03 15:12:23,827 [INFO] [api-gateway] Received DELETE request to /metrics
+2025-12-03 15:12:25,365 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:12:27,257 [ERROR] [api-gateway] Upstream service unavailable: /api/v1/login (status=503)
+2025-12-03 15:12:27,910 [INFO] [api-gateway] Received POST request to /api/v1/orders
+2025-12-03 15:12:29,510 [INFO] [auth-service] User login success user_id=1186 session_id=48aba536-6dd7-4695-911e-decb8fb2c507
+2025-12-03 15:12:31,428 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=2f8c921c-1a25-41b3-8635-25c0d2877e90
+2025-12-03 15:12:33,305 [INFO] [db-connection] Executed query in 153ms: SELECT * FROM users WHERE id=203
+2025-12-03 15:12:34,773 [WARNING] [auth-service] JWT token expired for user_id=2631
+2025-12-03 15:12:36,088 [INFO] [kafka-producer] Produced message to topic=auth-events offset=4006
+2025-12-03 15:12:36,469 [ERROR] [auth-service] OAuth2 callback error: state mismatch for request_id=34c7d0fe-11ad-4912-952f-dd9037b6af87
+2025-12-03 15:12:38,333 [INFO] [kafka-producer] Produced message to topic=user-activity offset=4705
+2025-12-03 15:12:39,374 [ERROR] [db-connection] DB connection timeout after 1339ms while acquiring from pool_size=25
+2025-12-03 15:12:39,691 [WARNING] [api-gateway] Slow API response 2318ms for endpoint /api/v1/orders
+2025-12-03 15:12:41,459 [INFO] [kafka-producer] Produced message to topic=order-stream offset=7891
+2025-12-03 15:12:42,375 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:12:43,448 [INFO] [auth-service] User login success user_id=1005 session_id=c61cb4ef-3dba-472a-b58e-f950f676c209
+2025-12-03 15:12:43,976 [INFO] [auth-service] User login success user_id=2149 session_id=a775f346-0d82-4411-ad47-15f315fc97b7
+2025-12-03 15:12:45,283 [ERROR] [kafka-producer] Failed to send message to topic=notifications, error=TimeoutException
+2025-12-03 15:12:46,470 [ERROR] [kafka-producer] Failed to send message to topic=user-activity, error=TimeoutException
+2025-12-03 15:12:48,174 [ERROR] [db-connection] DB connection timeout after 955ms while acquiring from pool_size=26
+2025-12-03 15:12:49,718 [ERROR] [auth-service] Failed to validate credentials for user_id=3885, reason=InvalidSignatureError
